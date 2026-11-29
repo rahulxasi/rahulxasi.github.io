@@ -1,9 +1,10 @@
-<!doctype html>
-<html lang="en" data-theme="dark">
+<!DOCTYPE html>
+
+<html data-theme="dark" lang="en">
 <head>
 <meta charset="utf-8"/>
-<meta content="H9q-jKJ_IuNcFWu3mei_DNRLOyvXcLhpG07euclAwWQ" name="google-site-verification">
-<meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport"/>
+<meta content="H9q-jKJ_IuNcFWu3mei_DNRLOyvXcLhpG07euclAwWQ" name="google-site-verification"/>
+<meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport">
 <meta content="#10131d" name="theme-color"/>
 <meta content="Explore Rahulkumar Gupta (rahulxasi), an Application Support Engineer with 2+ years of experience, Android and web development interests, and AI-assisted engineering." name="description"/><title>Rahulkumar Gupta | Application Support Engineer &amp; Developer</title>
 <link href="https://rahulxasi.github.io/" rel="canonical"/>
@@ -422,9 +423,53 @@ height:18px}
 transition:none!important}
 }
 
+
+/* V5: liquid editorial interface */
+:root{--violet:#a9a5ff;--shine:#b6ffe0;--panel:#10232b}
+:root[data-theme=light]{--violet:#5246a5;--shine:#176c55;--panel:#fff}
+body{background:radial-gradient(ellipse at 85% 5%,var(--glow),transparent 38%),var(--bg)}
+.hero{padding-top:65px}.hero-copy{position:relative}.hero h1{letter-spacing:-.075em}
+.visual{min-height:420px;border-radius:42px;isolation:isolate;cursor:crosshair}
+.visual::before{content:"";position:absolute;inset:0;z-index:-1;opacity:.35;
+background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:34px 34px;mask-image:radial-gradient(ellipse,black,transparent 75%)}
+.fluid{animation:none;position:relative;width:57%;border-radius:42% 58% 65% 35% / 45% 35% 65% 55%;
+background:radial-gradient(ellipse at 26% 16%,#effff8 0%,#93e8d2 12%,#377e82 28%,#172c45 48%,#766bb0 66%,#79d9c0 83%,#d6fff0 100%);
+box-shadow:inset 0 0 0 2px #caffed80,inset -12px -12px 24px #061b3b80,0 24px 45px #0004}
+.fluid span{text-shadow:0 2px 18px #0008}.orbit::after{content:"";position:absolute;left:12%;top:12%;width:7px;height:7px;border-radius:50%;background:var(--accent);box-shadow:0 0 12px var(--accent)}
+.visual-label{border-top:1px solid var(--line);padding-top:10px}.navlinks a{position:relative;transition:background .2s,color .2s,flex .25s}.navlinks a[aria-current] svg{animation:none}
+nav.glass{background:var(--panel);box-shadow:0 12px 35px #0003}.theme:hover,.command:hover{border-color:var(--accent)}
+.fact:first-child{background:linear-gradient(135deg,#b6ffe0,#86c9d9);color:#09251e}.fact:first-child strong{font-size:clamp(36px,5vw,60px)}
+#focus .grid{grid-template-columns:1.15fr .85fr}.tile{position:relative;overflow:hidden;isolation:isolate;min-height:200px}.tile:nth-child(3){background:linear-gradient(130deg,var(--glow),var(--panel))}.tile::before,.social::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:0;z-index:-1;background:radial-gradient(circle at var(--px,50%) var(--py,50%),var(--glow),transparent 65%);transition:opacity .25s}.tile:hover::before,.social:hover::before{opacity:1}.social{position:relative;isolation:isolate;overflow:hidden}
+.section-head{border-bottom:1px solid var(--line);padding-bottom:15px}.section-head>span{letter-spacing:.1em}.experience{border-left:3px solid var(--accent)}
+.journey{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:16px}.journey div{padding:16px;border-top:2px solid var(--line);position:relative}.journey div::before{content:"";position:absolute;top:-5px;left:0;width:8px;height:8px;border-radius:50%;background:var(--accent)}.journey small{display:block;color:var(--muted)}
+.nodes{position:relative;isolation:isolate}.nodes::before{content:"";position:absolute;inset:15% 12%;z-index:-1;background:linear-gradient(25deg,transparent 49%,var(--line) 50%,transparent 51%),linear-gradient(-25deg,transparent 49%,var(--line) 50%,transparent 51%)}
+.core{box-shadow:0 0 24px var(--glow)}.project{position:relative;overflow:hidden}.project::after{content:"";position:absolute;right:-35px;top:-55px;width:180px;height:180px;border:1px solid var(--line);border-radius:50%;box-shadow:0 0 0 20px var(--glow);pointer-events:none}
+.mobile-tools{display:none}.motion-note{font-size:11px;color:var(--muted);margin-top:12px}.btn,.social,.tile{transition:border-color .2s,background .2s}.tile:hover,.social:hover,.btn:hover{transform:none}
+@media(max-width:900px){.visual{min-height:275px;border-radius:30px}.fluid{width:min(45%,190px)}.hero{padding-top:24px}.mobile-tools{display:flex;justify-content:space-between;align-items:center;padding-top:18px}.mobile-tools button{background:var(--panel);border:1px solid var(--line);border-radius:30px;padding:9px 14px}.navlinks a{min-height:52px}.navlinks a[aria-current]{flex:1.35}.theme{width:40px}.journey{grid-template-columns:1fr}.journey div{border-top:0;border-left:2px solid var(--line);padding:8px 14px}.journey div::before{top:12px;left:-5px}}
+@media(max-width:480px){#focus .grid{grid-template-columns:1fr}.visual{min-height:245px}.navlinks a[aria-current] span{font-size:9px}.hero h1{font-size:clamp(42px,11.5vw,60px)}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+
+/* V6: Midnight Aurora / Pearl Frost */
+:root{--bg:#0c1220;--panel:#18243a;--ink:#edf2ff;--muted:#b4c2db;--accent:#b8caff;--line:#384862;--on:#17243d;--glow:#393a65;--violet:#c5b4ff;--shine:#d7e5ff;--glass:rgba(31,43,67,.86)}
+:root[data-theme=light]{--bg:#f5f7fc;--panel:#fff;--ink:#28354b;--muted:#50617a;--accent:#465d9b;--line:#cbd5e6;--on:#fff;--glow:#ddd8f6;--violet:#65549a;--shine:#526da5;--glass:rgba(255,255,255,.88)}
+body{background:radial-gradient(ellipse at 80% 0%,var(--glow),transparent 48%),var(--bg)}
+.glass{background:linear-gradient(145deg,rgba(150,170,220,.10),transparent 55%),var(--panel);box-shadow:inset 0 1px 0 #ffffff24,0 12px 35px #10182a12}
+nav.glass{background:var(--glass);backdrop-filter:blur(16px) saturate(145%);-webkit-backdrop-filter:blur(16px) saturate(145%);border-color:var(--line)}
+.navlinks a[aria-current]{box-shadow:inset 0 1px 2px #ffffff80,0 4px 14px #141c3520}
+.fact:first-child{background:linear-gradient(135deg,#dce6ff,#c5b7ee);color:#24334f}
+.fluid{border:0;touch-action:none;cursor:grab;z-index:2;background:radial-gradient(ellipse at 24% 16%,#fff 0%,#d5e3ff 13%,#849bc9 29%,#36436d 48%,#8c79bc 68%,#b5d2f5 84%,#eef5ff 100%);box-shadow:inset 0 0 0 2px #e6edff80,inset -12px -12px 24px #17213e80,0 24px 45px #0004}
+.fluid:active{cursor:grabbing}.fluid span{pointer-events:none}.visual{touch-action:pan-y}.visual canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:0}.orbit,.orbit-label,.visual-label{pointer-events:none}
+.about-block{margin:24px 0}.subhead{margin:0 0 14px}.subhead h3{font-size:22px}.engineering-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.engineering-grid article{padding:22px}.engineering-grid h3{margin:12px 0 8px}.engineering-intro{margin:0 0 18px}.source-link{margin-top:16px}
+.faq-list details{border-bottom:1px solid var(--line);padding:12px 0}.faq-list summary{cursor:pointer;font-weight:650}.faq-list p{padding:8px 0}.assistant input{width:100%;margin-top:8px;padding:10px;border:1px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink);font:inherit}.assistant label{display:block;margin-top:14px;font-size:13px}.magic-off #neural{visibility:hidden}.magic-off .orbit::after{display:none}
+#magic{font-size:22px}#magic-mobile{display:none}.navlinks a[aria-current] svg{animation:nav-pop .5s ease-out}.navlinks a[href="#about"][aria-current] svg{animation:nav-turn .5s ease-out}.navlinks a[href="#projects"][aria-current] svg{animation:nav-stack .5s ease-out}.navlinks a[href="#contact"][aria-current] svg{animation:nav-fly .5s ease-out}
+@keyframes nav-pop{50%{transform:translateY(-4px) scale(1.2)}}@keyframes nav-turn{50%{transform:rotate(-20deg) scale(1.1)}}@keyframes nav-stack{50%{transform:scale(1.25,.8)}}@keyframes nav-fly{50%{transform:translate(3px,-4px) rotate(-10deg)}}
+@media(max-width:900px){#magic{display:none}#magic-mobile{display:block}.mobile-tools{gap:5px;flex-wrap:wrap}.mobile-tools button{font-size:12px;padding:7px 10px}.engineering-grid{grid-template-columns:repeat(2,minmax(0,1fr))}nav.glass{backdrop-filter:none;-webkit-backdrop-filter:none;background:var(--panel)}.navlinks a[aria-current] span{font-size:11px}}
+@media(max-width:480px){.engineering-grid{grid-template-columns:1fr}.engineering-grid article{padding:18px}}
+@media(prefers-reduced-motion:reduce){#neural{visibility:hidden}*{animation:none!important;transition:none!important}}
+@media print{header,.visual,.mobile-tools,.reading-progress,dialog{display:none!important}body{background:white;color:black;padding:0}.glass{box-shadow:none;background:white;color:black;break-inside:avoid}p,.muted{color:#333}section{margin:20px 0}}
 </style>
-</head>
-<body><a class="skip" href="#main">Skip to content</a><div class="reading-progress" aria-hidden="true"></div><header class="wrap"><nav aria-label="Main navigation" class="glass">
+</meta></head>
+<body><a class="skip" href="#main">Skip to content</a><div aria-hidden="true" class="reading-progress"></div><header class="wrap"><nav aria-label="Main navigation" class="glass">
 <a class="brand" href="#main">rahul<span>xasi.</span>
 </a>
 <div class="navlinks">
@@ -434,29 +479,19 @@ transition:none!important}
 </svg>
 <span>Home</span>
 </a>
-<a aria-label="Experience" href="#experience">
+<a aria-label="About" href="#about">
 <svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="1.6" viewbox="0 0 24 24">
 <path d="M3 7h18v14H3z M8 7V3h8v4"></path>
 </svg>
-<span>Work</span>
+<span>About</span>
 </a>
-<a aria-label="Focus" href="#focus">
-<svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="1.6" viewbox="0 0 24 24">
-<path d="M12 2l3 7 7 3-7 3-3 7-3-7-7-3 7-3z"></path>
-</svg>
-<span>Focus</span>
-</a>
-<a aria-label="Education" href="#education">
-<svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="1.6" viewbox="0 0 24 24">
-<path d="M2 9l10-5 10 5-10 5z M6 12v6l6 3 6-3v-6"></path>
-</svg>
-<span>Study</span>
-</a>
+
+
 <a aria-label="Projects" href="#projects">
 <svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="1.6" viewbox="0 0 24 24">
 <path d="M3 5h7l2 3h9v12H3z"></path>
 </svg>
-<span>Build</span>
+<span>Projects</span>
 </a>
 <a aria-label="Contact" href="#contact">
 <svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="1.6" viewbox="0 0 24 24">
@@ -474,8 +509,10 @@ transition:none!important}
 <path d="M21 13A9 9 0 0 1 11 3a9 9 0 1 0 10 10Z"></path>
 </svg>
 </button>
-<button class="command" id="command" aria-label="Open quick navigation">⌘<span> K</span></button></nav></header>
+<button aria-label="Open quick navigation" class="command" id="command">⌘<span> K</span></button><button aria-label="Toggle magic effects" class="theme" id="magic" type="button">✧</button></nav></header>
 <main class="wrap" id="main">
+<div class="mobile-tools"><strong>rahul<span style="color:var(--accent)">xasi.</span></strong>
+<button aria-label="Open quick navigation" id="mobile-command" type="button">⌕ Explore</button><button id="magic-mobile" type="button">Magic: On</button></div>
 <div class="hero">
 <div class="hero-copy">
 <div class="eyebrow">
@@ -488,23 +525,23 @@ transition:none!important}
 <div class="actions">
 <a class="btn primary" href="https://github.com/rahulxasi" rel="noopener noreferrer" target="_blank">View GitHub <span aria-hidden="true">↗</span>
 </a>
-<a class="btn" href="#experience">Explore experience <span aria-hidden="true">↓</span>
+<a class="btn" href="#about">Explore experience <span aria-hidden="true">↓</span>
 </a>
 <a class="btn" href="#contact">Get in touch ↗</a>
 <a class="btn" href="#quick-view">30-second profile ↓</a></div>
 </div>
-<div aria-hidden="true" class="visual glass">
+<div class="visual glass"><canvas aria-hidden="true" id="neural"></canvas>
 <div class="orbit orbit-a">
 </div>
 <div class="orbit orbit-b">
 </div>
-<div class="fluid">
+<button aria-label="Drag the liquid identity or press to pulse" class="fluid" type="button">
 <span>RG</span>
-</div>
+</button>
 <span class="orbit-label orbit-top">01 / ENGINEER</span>
 <span class="orbit-label orbit-bottom">02 / EXPLORER</span>
 <div class="visual-label">
-<span>HUMAN × INTELLIGENCE</span>
+<span>DRAG OR TAP THE ORB</span>
 <span>01 / RG</span>
 </div>
 </div>
@@ -517,10 +554,10 @@ transition:none!important}
 <div class="fact glass"><strong>AI + Development</strong><small>Current technical focus</small>
 </div>
 </div>
-<section id="experience">
-<div class="section-head">
-<span>01 /</span>
-<h2>Experience</h2>
+<section id="about"><div class="section-head"><span>01 /</span><h2>About</h2></div><div class="about-block" id="experience">
+<div class="subhead">
+
+<h3>Experience</h3>
 </div>
 <div class="experience glass">
 <div>
@@ -529,11 +566,15 @@ transition:none!important}
 </div>
 <p class="muted">My professional background is in application support. Alongside my role, I am expanding my software development capabilities through independent projects and AI-assisted technical workflows.</p>
 </div>
-</section>
-<section id="focus">
-<div class="section-head">
-<span>02 /</span>
-<h2>What I'm building &amp; exploring</h2>
+<div aria-label="Professional journey" class="journey">
+<div><strong>Academic foundation</strong><small>Computer science and applications</small></div>
+<div><strong>Professional experience</strong><small>Application support engineering</small></div>
+<div><strong>Ongoing exploration</strong><small>Android, web and AI-assisted development</small></div>
+</div>
+</div><div class="about-block" id="focus">
+<div class="subhead">
+
+<h3>What I'm building &amp; exploring</h3>
 </div>
 <div class="grid">
 <article class="tile glass">
@@ -567,11 +608,10 @@ transition:none!important}
 <a class="tag" href="https://github.com/rahulxasi?tab=repositories" rel="noopener noreferrer" target="_blank">Browse repositories ↗</a>
 </article>
 </div>
-<div class="graph glass"><div class="graph-title"><span class="eyebrow">CONNECTED INTERESTS</span><h3>One curiosity. Multiple directions.</h3></div><div aria-label="Explore technical interests" class="nodes"><button data-node="Support">Support</button><button data-node="Android">Android</button><div class="core">RG</div><button data-node="Web">Web</button><button data-node="AI">AI</button></div><p aria-live="polite" id="node-answer">Select a node to explore my technical focus.</p></div></section>
-<section id="education">
-<div class="section-head">
-<span>03 /</span>
-<h2>Education</h2>
+<div class="graph glass"><div class="graph-title"><span class="eyebrow">CONNECTED INTERESTS</span><h3>One curiosity. Multiple directions.</h3></div><div aria-label="Explore technical interests" class="nodes"><button data-node="Support">Support</button><button data-node="Android">Android</button><div class="core">RG</div><button data-node="Web">Web</button><button data-node="AI">AI</button></div><p aria-live="polite" id="node-answer">Select a node to explore my technical focus.</p></div></div><div class="about-block" id="education">
+<div class="subhead">
+
+<h3>Education</h3>
 </div>
 <div class="grid">
 <article class="edu glass">
@@ -583,10 +623,12 @@ transition:none!important}
 <p class="muted">Computer Science</p>
 </article>
 </div>
-</section>
+</div></section>
+
+
 <section id="projects">
 <div class="section-head">
-<span>04 /</span>
+<span>02 /</span>
 <h2>Projects</h2>
 </div>
 <article class="glass project">
@@ -598,9 +640,9 @@ transition:none!important}
 <a class="btn" href="https://github.com/rahulxasi?tab=repositories" rel="noopener noreferrer" target="_blank">Explore GitHub repositories ↗</a>
 </article>
 </section>
-<section id="assistant"><div class="section-head"><span>05 /</span><h2>Explore my profile</h2></div><div class="glass assistant"><div><span class="eyebrow">INTERACTIVE PROFILE GUIDE</span><h3>Curious about my work?</h3><p>Quick answers, without an AI service.</p></div><div class="questions"><button data-answer="0">What is your experience?</button><button data-answer="1">What are you building?</button><button data-answer="2">How do you use AI?</button><button data-answer="3">What is your education?</button><p aria-live="polite" id="answer">Choose a question to get started.</p></div></div></section><section id="contact">
+<section id="contact">
 <div class="section-head">
-<span>06 /</span>
+<span>03 /</span>
 <h2>Contact</h2>
 </div>
 <div class="glass contact-panel">
@@ -637,13 +679,13 @@ transition:none!important}
 </div>
 <p class="owner-note">Open to meaningful professional conversations, new opportunities and collaborations. Let’s explore what we can build together.</p>
 </div>
-</section>
-<footer>
+<div class="about-block" id="assistant"><div class="glass assistant"><div><span class="eyebrow">PROFILE KNOWLEDGE BASE</span><h3>Ask my portfolio</h3><p>Search quick answers about my professional profile. Local FAQ, not generative AI.</p><label for="faq-search">Find an answer</label><input id="faq-search" placeholder="Experience, education, AI…" type="search"/></div><div class="faq-list"><details><summary>What is your professional experience?</summary><p>2+ years as an Application Support Engineer.</p></details><details><summary>What are your educational qualifications?</summary><p>Bachelor of Computer Science and Master of Computer Applications.</p></details><details><summary>What are you building?</summary><p>Android, web and AI-assisted side projects are in progress.</p></details><details><summary>How do you use AI?</summary><p>For technical analysis, problem-solving and AI-assisted coding.</p></details><details><summary>How can I connect?</summary><p>Use the LinkedIn, GitHub or Gmail links above.</p></details><p hidden="" id="faq-empty">No matching answer. Feel free to connect directly.</p></div></div></div></section>
+<section id="engineering"><div class="section-head"><span>04 /</span><h2>Behind the portfolio.</h2></div><p class="engineering-intro">Thoughtfully designed. Responsibly engineered.</p><div class="engineering-grid"><article class="glass"><span class="eyebrow">01 / TRANSPARENCY</span><h3>Public source</h3><p>Free to view on GitHub. Source reuse is subject to the repository license.</p></article><article class="glass"><span class="eyebrow">02 / HOSTING</span><h3>₹0</h3><p>Hosted on GitHub Pages using free hosting.</p></article><article class="glass"><span class="eyebrow">03 / PRIVACY</span><h3>Privacy first</h3><p>Designed without credentials, private records or tracking scripts. Contact links are public.</p></article><article class="glass"><span class="eyebrow">04 / PERFORMANCE</span><h3>250 ms target</h3><p>Lightweight architecture targeting fast initial rendering on a good connection. Not a measured result.</p></article><article class="glass"><span class="eyebrow">05 / DISCOVERABILITY</span><h3>SEO ready</h3><p>Semantic HTML, canonical metadata and structured profile data.</p></article><article class="glass"><span class="eyebrow">06 / ARCHITECTURE</span><h3>One file</h3><p>No backend or database. Optional Motion CDN enhancement.</p></article></div><a class="btn source-link" href="https://github.com/rahulxasi/rahulxasi.github.io" rel="noopener noreferrer" target="_blank">Explore source code ↗</a></section><footer>
 <span>© <span id="year">2026</span> Rahulkumar Gupta</span>
 <a href="#main">Back to top ↑</a>
 </footer>
 </main>
-<dialog id="palette" aria-labelledby="palette-title"><h3 id="palette-title">Quick navigation</h3><input id="search" type="search" aria-label="Search sections" placeholder="Search portfolio sections"><div><a href="#main">Home</a><a href="#experience">Experience</a><a href="#focus">Focus</a><a href="#education">Education</a><a href="#projects">Projects</a><a href="#contact">Contact</a><a href="#assistant">Profile guide</a></div><button id="close">Close</button></dialog>
+<dialog aria-labelledby="palette-title" id="palette"><h3 id="palette-title">Quick navigation</h3><input aria-label="Search sections" id="search" placeholder="Search portfolio sections" type="search"/><div><a href="#main">Home</a><a href="#about">About</a><a href="#projects">Projects</a><a href="#contact">Contact</a></div><button id="close">Close</button></dialog>
 <script>
 (()=>{const root=document.documentElement;
 const $=s=>document.querySelector(s);
@@ -651,7 +693,7 @@ const all=s=>[...document.querySelectorAll(s)];
 const theme=$('#theme');
 function sync(){const dark=root.dataset.theme!=='light';
 theme.setAttribute('aria-label',dark?'Switch to light theme':'Switch to dark theme');
-$('meta[name="theme-color"]').content=dark?'#09131a':'#eef5f1'}theme.addEventListener('click',()=>{root.dataset.theme=root.dataset.theme==='light'?'dark':'light';
+$('meta[name="theme-color"]').content=dark?'#0c1220':'#f5f7fc'}theme.addEventListener('click',()=>{root.dataset.theme=root.dataset.theme==='light'?'dark':'light';
 try{localStorage.setItem('theme',root.dataset.theme)}catch(e){}sync()});
 sync();
 $('#year').textContent=new Date().getFullYear();
@@ -670,15 +712,13 @@ schedule();
 const nodes={Support:'Application support is my professional foundation, with 2+ years of experience.',Android:'Exploring practical Android application development.',Web:'Building responsive modern web applications.',AI:'Using AI tools for analysis, problem-solving and modern coding.'};
 all('[data-node]').forEach(b=>b.addEventListener('click',()=>{all('[data-node]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));
 $('#node-answer').textContent=nodes[b.dataset.node]}));
-const answers=['I have 2+ years of professional experience as an Application Support Engineer.','I am working on Android apps, web applications and independent side projects.','I use AI tools for technical analysis, problem-solving and AI-assisted coding.','My academic background includes Bachelor of Computer Science and Master of Computer Applications.'];
-all('[data-answer]').forEach(b=>b.addEventListener('click',()=>{all('[data-answer]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));
-$('#answer').textContent=answers[Number(b.dataset.answer)]}));
 const dialog=$('#palette');
 const search=$('#search');
 function open(){if(!dialog.open){dialog.showModal();
 search.value='';
 filter();
 search.focus()}}function filter(){all('#palette a').forEach(a=>a.hidden=!a.textContent.toLowerCase().includes(search.value.toLowerCase()))}$('#command').addEventListener('click',open);
+$('#mobile-command').addEventListener('click',open);
 $('#close').addEventListener('click',()=>dialog.close());
 search.addEventListener('input',filter);
 all('#palette a').forEach(a=>a.addEventListener('click',()=>dialog.close()));
@@ -687,7 +727,87 @@ dialog.open?dialog.close():open()}});
 document.addEventListener('visibilitychange',()=>root.classList.toggle('paused',document.hidden));
 if('IntersectionObserver'in window){const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&e.target.animate)e.target.animate([{transform:'translateY(8px)'},{transform:'translateY(0)'}],{duration:450,easing:'ease-out'});
 observer.unobserve(e.target)}}),{threshold:.15});
-all('section .section-head').forEach(e=>observer.observe(e))}})();
+/* Motion module handles enhanced scroll effects. */}})();
 
 </script>
-</body></html>
+<script type="module">
+// Progressive enhancement: the portfolio works even if the CDN is unavailable.
+const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+const fine = matchMedia('(hover: hover) and (pointer: fine)');
+if (!reduced.matches) {
+  try {
+    const { animate, stagger } = await import('https://cdn.jsdelivr.net/npm/motion@12.23.24/+esm');
+    const q = (s) => document.querySelector(s);
+    const qa = (s) => [...document.querySelectorAll(s)];
+    const running = new Set();
+    const play = (el, frames, options) => {
+      if (!el || reduced.matches || document.hidden || document.documentElement.classList.contains('magic-off')) return;
+      const a = animate(el, frames, options);
+      running.add(a);
+      Promise.resolve(a).then(() => running.delete(a), () => running.delete(a));
+      return a;
+    };
+    play(qa('.hero-copy > *'), { y:[12,0], opacity:[.65,1] },
+      { duration:.55, delay:stagger(.07), ease:'easeOut' });
+    const fluid = q('.fluid');
+    fluid.addEventListener('click',()=>play(fluid.querySelector('span'),{scale:[1,1.18,1]},{duration:.5}));
+    window.addEventListener('orb-release',()=>play(fluid,{scale:[1.07,1]},{type:'spring',stiffness:220,damping:16}));
+    const nav = qa('.navlinks a');
+    const pop = (el) => play(el,{scale:[.85,1.22,1],y:[0,-3,0]},
+      {duration:.48,ease:'easeOut'});
+    const observer = new MutationObserver(records=>{
+      for(const r of records) if(r.target.hasAttribute('aria-current')) pop(r.target.querySelector('svg'));
+    });
+    nav.forEach(a=>observer.observe(a,{attributes:true,attributeFilter:['aria-current']}));
+    qa('.theme,.nodes button,.questions button').forEach(b=>b.addEventListener('click',()=>pop(b)));
+    if('IntersectionObserver' in window){
+      const reveal = new IntersectionObserver(entries=>{
+        for(const e of entries) if(e.isIntersecting){
+          play(e.target,{y:[14,0],opacity:[.72,1]}, {duration:.55,ease:'easeOut'});
+          reveal.unobserve(e.target);
+        }
+      },{threshold:.12});
+      qa('.section-head,.tile,.edu,.experience,.project,.graph,.contact-panel,.journey').forEach(el=>reveal.observe(el));
+    }
+    qa('.btn,.social,.tile').forEach(el=>{
+      el.addEventListener('pointerenter',()=>{if(fine.matches)play(el,{y:-3},{type:'spring',stiffness:260,damping:22});});
+      el.addEventListener('pointerleave',()=>play(el,{x:0,y:0},{type:'spring',stiffness:260,damping:22}));
+      el.addEventListener('pointermove',e=>{
+        if(!fine.matches||reduced.matches)return;
+        const r=el.getBoundingClientRect();
+        el.style.setProperty('--px',`${e.clientX-r.left}px`);
+        el.style.setProperty('--py',`${e.clientY-r.top}px`);
+      });
+    });
+  } catch(error) {
+    // No dependency is required for navigation, theme, or content visibility.
+    console.info('Optional animation engine unavailable.');
+  }
+}
+</script>
+<script>
+(()=>{
+const root=document.documentElement, field=document.querySelector('.visual'), orb=document.querySelector('.fluid'), canvas=document.querySelector('#neural'), ctx=canvas.getContext('2d');
+const reduced=matchMedia('(prefers-reduced-motion: reduce)'); let enabled=true;
+try{enabled=localStorage.getItem('magic')!=='off'}catch(e){}
+let frame=0,visible=true,w=0,h=0,particles=[],ripples=[],pointer=null,drag=null,dx=0,dy=0;
+const controls=[document.querySelector('#magic'),document.querySelector('#magic-mobile')];
+function sync(){root.classList.toggle('magic-off',!enabled);controls.forEach(b=>b.setAttribute('aria-pressed',String(enabled)));controls[1].textContent='Magic: '+(enabled?'On':'Off');if(!enabled)release();run()}
+controls.forEach(b=>b.addEventListener('click',()=>{enabled=!enabled;try{localStorage.setItem('magic',enabled?'on':'off')}catch(e){}sync()}));
+function resize(){w=field.clientWidth;h=field.clientHeight;const d=Math.min(devicePixelRatio||1,1.5);canvas.width=w*d;canvas.height=h*d;if(ctx)ctx.setTransform(d,0,0,d,0,0);particles=Array.from({length:w<500?28:48},()=>({x:Math.random()*w,y:Math.random()*h,vx:(Math.random()-.5)*.45,vy:(Math.random()-.5)*.45}));run()}
+function run(){if(frame)cancelAnimationFrame(frame);frame=0;if(ctx&&enabled&&!reduced.matches&&visible&&!document.hidden)frame=requestAnimationFrame(draw);else if(ctx)ctx.clearRect(0,0,w,h)}
+function draw(){frame=0;ctx.clearRect(0,0,w,h);const light=root.dataset.theme==='light';const rgb=light?'75,98,160':'170,192,255';for(let i=0;i<particles.length;i++){const a=particles[i];a.x+=a.vx;a.y+=a.vy;if(pointer){const x=pointer.x-a.x,y=pointer.y-a.y;if(Math.hypot(x,y)<110){a.x+=x*.012;a.y+=y*.012}}if(a.x<0||a.x>w)a.vx*=-1;if(a.y<0||a.y>h)a.vy*=-1;a.x=Math.max(0,Math.min(w,a.x));a.y=Math.max(0,Math.min(h,a.y));ctx.fillStyle=`rgba(${rgb},.7)`;ctx.beginPath();ctx.arc(a.x,a.y,1.6,0,Math.PI*2);ctx.fill();for(let j=i+1;j<particles.length;j++){const b=particles[j],d=Math.hypot(a.x-b.x,a.y-b.y);if(d<75){ctx.strokeStyle=`rgba(${rgb},${.24*(1-d/75)})`;ctx.beginPath();ctx.moveTo(a.x,a.y);ctx.lineTo(b.x,b.y);ctx.stroke()}}}for(const r of ripples){ctx.strokeStyle=`rgba(${rgb},${Math.max(0,r.a)})`;ctx.beginPath();ctx.arc(r.x,r.y,r.r,0,Math.PI*2);ctx.stroke();r.r+=2.8;r.a-=.025}ripples=ripples.filter(r=>r.a>0);frame=requestAnimationFrame(draw)}
+function pos(e){const r=field.getBoundingClientRect();return{x:e.clientX-r.left,y:e.clientY-r.top}}
+field.addEventListener('pointermove',e=>{pointer=pos(e)});field.addEventListener('pointerleave',()=>pointer=null);field.addEventListener('pointerup',()=>pointer=null);field.addEventListener('pointercancel',()=>pointer=null);
+field.addEventListener('pointerdown',e=>{if(enabled&&!reduced.matches){ripples.push({...pos(e),r:4,a:.8});if(ripples.length>12)ripples.shift()}});
+orb.addEventListener('pointerdown',e=>{if(!enabled||reduced.matches||e.button!==0)return;drag={id:e.pointerId,x:e.clientX,y:e.clientY};orb.setPointerCapture(e.pointerId)});
+orb.addEventListener('pointermove',e=>{if(!drag||drag.id!==e.pointerId)return;dx=Math.max(-w*.23,Math.min(w*.23,e.clientX-drag.x));dy=Math.max(-h*.2,Math.min(h*.2,e.clientY-drag.y));orb.style.translate=`${dx}px ${dy}px`});
+function release(){if(!drag)return;drag=null;if(enabled&&!reduced.matches&&orb.animate)orb.animate([{translate:`${dx}px ${dy}px`},{translate:'0px 0px'}],{duration:550,easing:'cubic-bezier(.2,1.45,.5,1)'});orb.style.translate='0px 0px';dx=dy=0;window.dispatchEvent(new Event('orb-release'))}
+['pointerup','pointercancel','lostpointercapture'].forEach(n=>orb.addEventListener(n,release));
+if('ResizeObserver'in window)new ResizeObserver(resize).observe(field);else addEventListener('resize',resize);
+if('IntersectionObserver'in window)new IntersectionObserver(e=>{visible=e[0].isIntersecting;run()}).observe(field);
+document.addEventListener('visibilitychange',run);reduced.addEventListener('change',()=>{release();run()});resize();sync();
+const input=document.querySelector('#faq-search'),items=[...document.querySelectorAll('.faq-list details')];input.addEventListener('input',()=>{const q=input.value.trim().toLowerCase();items.forEach(d=>d.hidden=!d.textContent.toLowerCase().includes(q));document.querySelector('#faq-empty').hidden=items.some(d=>!d.hidden)});
+})();
+</script></body>
+</html>
